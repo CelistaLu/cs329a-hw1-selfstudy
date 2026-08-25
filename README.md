@@ -13,12 +13,12 @@
 
 - Stanford 官网把 Lecture 1–3 列为 Course Overview、Test-time Compute Scaling、Robust Verification；Homework 1 在 Lecture 4 当天发布。因此“前三讲之后做第一份作业”的判断是正确的。
 - 用户收到的 `HW1-推理时计算缩放与鲁棒验证.md` **不是 Stanford 官方公开 HW1 原文**。官方 Fall 2025 HW1 使用 AIME25，包含 zero-shot、majority voting、生成式 reward model、反馈式自改进和分析；收到的版本把相同主题扩展成 6 道理论题和 3 组大型实验。
-- 本自学包按收到的扩展版作答；`cs329a-hw1-official/` 保留了官方公开仓库，便于对照。
+- 本自学包按收到的扩展版作答；官方原版可在 [Stanford CS329A Homework 1](https://github.com/stanford-cs329a/cs329a-homework1-fall2025-public) 对照查看。
 
 ## 运行离线实验
 
 ```bash
-cd cs329a_hw1_selfstudy
+cd cs329a-hw1-selfstudy
 python3 -m unittest discover -s tests -v
 python3 run_synthetic.py
 ```
