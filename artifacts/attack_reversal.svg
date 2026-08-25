@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="20">Best-of-n accuracy under verifier attacks (p=0.1)</text>
+<line x1="78" y1="50" x2="78" y2="452" stroke="#111"/>
+<line x1="78" y1="452" x2="872" y2="452" stroke="#111"/>
+<line x1="78" y1="452.00" x2="872" y2="452.00" stroke="#e5e7eb"/>
+<text x="68" y="456.00" text-anchor="end" font-family="sans-serif" font-size="12">0.00</text>
+<line x1="78" y1="351.50" x2="872" y2="351.50" stroke="#e5e7eb"/>
+<text x="68" y="355.50" text-anchor="end" font-family="sans-serif" font-size="12">0.25</text>
+<line x1="78" y1="251.00" x2="872" y2="251.00" stroke="#e5e7eb"/>
+<text x="68" y="255.00" text-anchor="end" font-family="sans-serif" font-size="12">0.50</text>
+<line x1="78" y1="150.50" x2="872" y2="150.50" stroke="#e5e7eb"/>
+<text x="68" y="154.50" text-anchor="end" font-family="sans-serif" font-size="12">0.75</text>
+<line x1="78" y1="50.00" x2="872" y2="50.00" stroke="#e5e7eb"/>
+<text x="68" y="54.00" text-anchor="end" font-family="sans-serif" font-size="12">1.00</text>
+<text x="78.00" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">1</text>
+<text x="137.75" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">2</text>
+<text x="197.51" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">4</text>
+<text x="257.26" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">8</text>
+<text x="317.02" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">16</text>
+<text x="376.77" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">32</text>
+<text x="436.53" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">64</text>
+<text x="496.28" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">128</text>
+<text x="556.04" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">256</text>
+<text x="673.50" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">1000</text>
+<text x="872.00" y="474" text-anchor="middle" font-family="sans-serif" font-size="11">10000</text>
+<polyline points="78.00,411.80 137.75,375.62 197.51,313.75 257.26,223.05 317.02,124.49 376.77,63.80 406.16,53.51 436.53,50.47 496.28,50.00 556.04,50.00 673.50,50.00 872.00,50.00" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="92" y1="50" x2="118" y2="50" stroke="#2563eb" stroke-width="3"/>
+<text x="125" y="54" font-family="sans-serif" font-size="12">q=0</text>
+<polyline points="78.00,411.80 137.75,375.69 197.51,314.14 257.26,224.55 317.02,129.06 376.77,74.79 406.16,69.32 436.53,72.96 496.28,93.76 556.04,132.76 673.50,288.63 872.00,451.95" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="92" y1="68" x2="118" y2="68" stroke="#dc2626" stroke-width="3"/>
+<text x="125" y="72" font-family="sans-serif" font-size="12">q=0.001</text>
+<polyline points="78.00,411.80 137.75,376.34 197.51,317.64 257.26,237.73 317.02,167.57 376.77,161.00 406.16,186.60 436.53,226.86 496.28,325.63 556.04,412.27 673.50,451.95 872.00,452.00" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+<line x1="92" y1="86" x2="118" y2="86" stroke="#16a34a" stroke-width="3"/>
+<text x="125" y="90" font-family="sans-serif" font-size="12">q=0.01</text>
+<polyline points="78.00,411.80 137.75,382.86 197.51,349.38 257.26,337.45 317.02,376.91 376.77,432.82 406.16,446.26 436.53,451.04 496.28,452.00 556.04,452.00 673.50,452.00 872.00,452.00" fill="none" stroke="#9333ea" stroke-width="2.5"/>
+<line x1="92" y1="104" x2="118" y2="104" stroke="#9333ea" stroke-width="3"/>
+<text x="125" y="108" font-family="sans-serif" font-size="12">q=0.1</text>
+<text x="475.0" y="502" text-anchor="middle" font-family="sans-serif" font-size="14">number of samples n (log scale)</text>
+<text x="18" y="251.0" text-anchor="middle" transform="rotate(-90 18 251.0)" font-family="sans-serif" font-size="14">exact accuracy</text>
+</svg>

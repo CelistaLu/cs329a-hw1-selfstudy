@@ -1,0 +1,5 @@
+p=0.1, q=0.001
+continuous approximate n*=45.2803
+A_approx(n*)=0.951912
+A_approx(10000)=0.000122855
+best discrete exact n=45
