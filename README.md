@@ -2,6 +2,8 @@
 
 An independent study package for the first three lectures of Stanford CS329A, **Self-Improving AI Agents**:
 
+> 中文会议资料：[中文导航、前三讲笔记与 HW1 完整材料](docs/zh-CN/README.md)
+
 1. Course Overview
 2. Test-Time Compute Scaling
 3. Robust Verification
@@ -61,4 +63,3 @@ The full model-based experiments require roughly `200 × 256` generations, ORM/P
 - [Let's Verify Step by Step](https://arxiv.org/abs/2305.20050)
 - [Math-Shepherd](https://arxiv.org/abs/2312.08935)
 - [Shrinking the Generation-Verification Gap with Weak Verifiers](https://arxiv.org/abs/2506.18203)
-
