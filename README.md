@@ -1,12 +1,16 @@
-# Stanford CS329A: Lectures 1–3 and HW1 Self-Study Package
+# Stanford CS329A | Self-Improving AI Agents
 
-An independent study package for the first three lectures of Stanford CS329A, **Self-Improving AI Agents**:
+My study notes, assignment solutions, and presentation materials for Stanford CS329A.
 
-> 中文会议资料：[中文导航、前三讲笔记与 HW1 完整材料](docs/zh-CN/README.md)
+## Study guide
 
-1. Course Overview
-2. Test-Time Compute Scaling
-3. Robust Verification
+| Topic | Where to start |
+| --- | --- |
+| Lectures 1–3 · Course overview, test-time compute, and verification | [Lecture notes](lecture-notes.md) |
+| Study-group HW1 · Scaling and robust verification | [Walkthrough](hw1-walkthrough.md) · [Worked solutions](hw1-complete-solutions.md) · [Experiment outputs](artifacts/) |
+| Stanford Fall 2025 HW1 · Evaluating inference strategies on AIME25 | [Implementation guide](official_hw1/README.md) · [Reference code](official_hw1/reference_solution.py) |
+| Lectures 7–9 · Search, evaluation, and self-improvement | [Study-group HW4: ten conceptual questions and answers](docs/hw4-concept-exercises.md) |
+| Meeting materials in Chinese | [Notes and walkthroughs](docs/zh-CN/README.md) · [Presentation PDFs](output/pdf/) |
 
 The repository includes detailed lecture notes, a guided homework walkthrough, complete written solutions, dependency-free reference code, tests, and reproducible synthetic experiments.
 
@@ -36,7 +40,7 @@ No third-party Python packages are required. The experiment writes two CSV files
 
 ## Verified Results
 
-- All 6 unit tests pass.
+- Run the test command above to check both the synthetic estimators and the official HW1 reference logic.
 - With 10,000 synthetic Bernoulli samples, the unbiased pass@k estimator stays within 1% relative error of the analytic value for every `1 <= k <= 100` in the fixed-seed test.
 - For the verifier-attack model with `p = 0.1` and `q = 0.001`, the continuous approximation predicts `n* = 45.2803`; the exact discrete optimum is `n = 45`.
 
