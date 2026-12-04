@@ -7,9 +7,12 @@ My study notes, assignment solutions, and presentation materials for Stanford CS
 | Topic | Where to start |
 | --- | --- |
 | Lectures 1–3 · Course overview, test-time compute, and verification | [Lecture notes](lecture-notes.md) |
+| Lectures 4–6 · Tool feedback, planning, and RL at training time | [Reading notes and worked examples](docs/lectures-04-06.md) |
+| Stanford Fall 2025 HW2 · Code generation and verification | [HumanEval solutions and reproduction guide](official_hw2/README.md) |
+| Stanford Fall 2025 HW3 · Tool-augmented agents and deep research | [API workflow solutions and reproduction guide](official_hw3/README.md) |
 | Study-group HW1 · Scaling and robust verification | [Walkthrough](hw1-walkthrough.md) · [Worked solutions](hw1-complete-solutions.md) · [Experiment outputs](artifacts/) |
 | Stanford Fall 2025 HW1 · Evaluating inference strategies on AIME25 | [Implementation guide](official_hw1/README.md) · [Reference code](official_hw1/reference_solution.py) |
-| Lectures 7–9 · Search, evaluation, and self-improvement | [Study-group HW4: ten conceptual questions and answers](docs/hw4-concept-exercises.md) |
+| Study-group sessions 7–9 · Search, evaluation, and self-improvement | [Study-group HW4: ten conceptual questions and answers](docs/hw4-concept-exercises.md) |
 | Meeting materials in Chinese | [Notes and walkthroughs](docs/zh-CN/README.md) · [Presentation PDFs](output/pdf/) |
 
 The repository includes detailed lecture notes, a guided homework walkthrough, complete written solutions, dependency-free reference code, tests, and reproducible synthetic experiments.
